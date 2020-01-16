@@ -1,4 +1,4 @@
-Welcome to the green_chillies wiki!
+![](https://i.pinimg.com/originals/85/fe/1f/85fe1ff8a170a9011b4905fcc408783b.jpg)Welcome to the green_chillies wiki!
 
 Sl.no|Name|USN
 -----|----|---
